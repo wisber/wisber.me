@@ -19,7 +19,7 @@
 		"@astrojs/mdx": "^4.3.13",
 		"@astrojs/react": "^4.4.2",
 		"@astrojs/rss": "^4.0.14",
-		"@astrojs/sitemap": "^3.6.0",
+		"@astrojs/sitemap": "^3.7.1",
 		"@expressive-code/plugin-collapsible-sections": "^0.41.5",
 		"@expressive-code/plugin-line-numbers": "^0.41.7",
 		"@iconify-json/lucide": "^1.2.96",
